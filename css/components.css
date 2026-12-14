@@ -591,6 +591,24 @@
     text-underline-offset: 0.2em;
 }
 
+.not-found {
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: var(--space-4);
+    min-height: 100svh;
+}
+
+.not-found-code {
+    font-size: clamp(4rem, 14vw, 9rem);
+    font-weight: var(--weight-extrabold);
+    line-height: 1;
+}
+
+.not-found .btn {
+    margin-block-start: var(--space-2);
+}
+
 /* Tablet */
 @media (width < 1024px) {
     .grid-3 {

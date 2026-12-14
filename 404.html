@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>404 — Page not found | Shatrujit Biswal</title>
+    <base href="/">
+    <script>
+        // The requested URL may be nested, including on GitHub Pages project sites.
+        if (location.hostname.endsWith(".github.io") && location.pathname.startsWith("/portfolio/")) {
+            document.querySelector("base").href = "/portfolio/";
+        }
+    </script>
+    <script src="js/theme-init.js"></script>
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+    <main class="container section text-center not-found">
+        <p class="text-accent text-mono not-found-code" aria-hidden="true">404</p>
+        <h1>Page not found</h1>
+        <p class="text-muted">The page you’re looking for may have moved or no longer exists.</p>
+        <a class="btn btn-primary" href="index.html">Go to homepage <span aria-hidden="true">&rarr;</span></a>
+    </main>
+</body>
+
+</html>

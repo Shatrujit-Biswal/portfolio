@@ -56,6 +56,15 @@ flowchart LR
 - The layout uses a 1280px maximum container. Project cards go from one column to two at 768px and three at 1024px. The skills grid uses two, three, four, or six columns across its breakpoints. The named fonts are not bundled, so browsers use the declared fallbacks when the fonts are not installed locally.
 - The pages use semantic landmarks, skip links, visible keyboard focus, and reduced-motion styles. Each page has its own title and description.
 
+## Preview the custom 404 page
+
+For local development, run `python3 .env/dev_server.py` from the repository root,
+then open
+`http://127.0.0.1:8000/missing/example`. The preview serves [404.html](./404.html)
+with HTTP status 404. Opening the file directly or using a generic static server
+does not test custom error handling. On a deployed site, the hosting server
+must serve the same file for missing URLs.
+
 ## Updating the site
 
 | To change | Edit |
