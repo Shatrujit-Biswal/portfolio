@@ -10,7 +10,7 @@ A static portfolio showcasing my work across DevOps, site reliability engineerin
 | [Projects](./pages/projects.html) | `/pages/projects.html` | A dedicated project listing. It currently shows the same three projects as the homepage; each card links to GitHub rather than to an individual project page. |
 | [Contact](./pages/contact.html) | `/pages/contact.html` | Links to LinkedIn, GitHub, and X. There is no contact form. |
 
-### Featured work
+## Featured work
 
 | Project | Focus |
 | --- | --- |
@@ -21,6 +21,15 @@ A static portfolio showcasing my work across DevOps, site reliability engineerin
 ## Architecture
 
 The site runs directly in the browser using semantic HTML, custom CSS, vanilla JavaScript ES modules, and static JSON. It has no framework, build step, package installation, application backend, or database. The browser renders the HTML first; JavaScript enhances it with interactive navigation, theme controls, project cards, and skill icons.
+
+```mermaid
+flowchart LR
+    Host["Static host"] --> HTML["HTML pages<br/>Home, Projects, Contact"]
+    HTML --> Browser["Browser renders pages<br/>with shared CSS"]
+    Browser --> JS["JavaScript enhances the pages<br/>Theme, navigation, projects, skills"]
+    JS -->|Fetches| JSON["Static JSON<br/>Projects and skills"]
+    HTML --> Fallback["Fallback content<br/>Project links and skill names"]
+```
 
 | Location | Responsibility |
 | --- | --- |
@@ -45,21 +54,7 @@ The site runs directly in the browser using semantic HTML, custom CSS, vanilla J
 - [`variables.css`](./css/variables.css) defines typography, spacing, radii, layout, and motion tokens. [`themes.css`](./css/themes.css) maps those shared layouts to warm ivory, teal, and coral in day mode and near-black, cream, and burnt orange in night mode.
 - [`global.css`](./css/global.css) provides the reset, focus styles, layout helpers, and reduced-motion behavior. [`components.css`](./css/components.css) styles the content sections and responsive grids. [`header.css`](./css/header.css) and [`theme-switcher.css`](./css/theme-switcher.css) style the navigation and theme control.
 - The layout uses a 1280px maximum container. Project cards go from one column to two at 768px and three at 1024px. The skills grid uses two, three, four, or six columns across its breakpoints. The named fonts are not bundled, so browsers use the declared fallbacks when the fonts are not installed locally.
-- The pages use semantic landmarks, skip links, visible keyboard focus, and reduced-motion styles. Each page has its own title and description, and all three currently include `noindex` for pre-launch review.
-
-## Local preview
-
-Use a modern browser and serve the site over HTTP rather than opening the HTML with `file://`: the JavaScript modules and JSON requests need an HTTP origin.
-
-If your local checkout already has the ignored preview helper, run this from the project root:
-
-```sh
-python3 dev_server.py
-```
-
-Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) and stop the preview with Ctrl+C. The helper is local-only, serves an exact allowlist, and is not included in a fresh clone or part of the deployed site.
-
-For a fresh clone without the helper, point any static HTTP server at a separate preview directory containing only [`index.html`](./index.html) and the [`pages/`](./pages/), [`css/`](./css/), [`js/`](./js/), [`data/`](./data/), and [`assets/`](./assets/) site files. Preserve their relative paths. Do not serve a development checkout that contains private files.
+- The pages use semantic landmarks, skip links, visible keyboard focus, and reduced-motion styles. Each page has its own title and description.
 
 ## Updating the site
 
@@ -67,26 +62,7 @@ For a fresh clone without the helper, point any static HTTP server at a separate
 | --- | --- |
 | Introduction, About copy, or homepage links | [`index.html`](./index.html). |
 | Project cards and order | [`data/featured-projects.json`](./data/featured-projects.json). Each record takes a string `title`, a string `description`, a `technologies` array of strings, and an HTTPS GitHub `repository` URL. Keep both HTML fallback lists in sync when titles or links change. |
-| Skill tiles and order | [`data/skills.json`](./data/skills.json). Each record takes a `name` and an `icon` filename (lowercase letters, numbers, or hyphens followed by `.svg`). Put new icons in [`assets/icons/`](./assets/icons/) and update the homepage fallback list. If using the allowlisted preview helper, add the new icon to its allowlist as well. |
+| Skill tiles and order | [`data/skills.json`](./data/skills.json). Each record takes a `name` and an `icon` filename (lowercase letters, numbers, or hyphens followed by `.svg`). Put new icons in [`assets/icons/`](./assets/icons/) and update the homepage fallback list. |
 | Social profiles | [`pages/contact.html`](./pages/contact.html); check the GitHub link in the [homepage footer](./index.html) if that profile changes. |
 | Portrait | [`profile_WBG.png`](./assets/images/projects/profile_WBG.png) is used on both Home and Contact. Update both image references and dimensions if the replacement filename or size changes. |
 | Shared colors, spacing, or layout | Start with [`themes.css`](./css/themes.css) for colors, [`variables.css`](./css/variables.css) for tokens, and [`components.css`](./css/components.css) for section layouts. Check both themes after changing shared styles. |
-
-## Manual verification
-
-- [ ] Open Home, Projects, and Contact over HTTP. Follow the homepage anchors, page-to-page links, and outbound repository and profile links.
-- [ ] Check a narrow phone, tablet, and desktop width. Look for horizontal scrolling, clipped content, or a header that covers a section after an anchor jump.
-- [ ] Use Tab to reach the skip link, menu, and theme switch. On mobile, open the menu, press Escape, and confirm that focus returns to its button.
-- [ ] Toggle both themes, reload, and open another tab to check persistence. Clear the saved preference and verify that the site follows the device setting again.
-- [ ] Enable reduced motion and confirm scrolling and transitions no longer animate noticeably.
-- [ ] Disable JavaScript or block the JSON requests. Confirm that project links and skill names remain available. Re-enable scripts and check for failed requests or console errors.
-
-## Deployment
-
-GitHub and Cloudflare Pages are planned; deployment is not configured in this repository. The site requires no build command. Publish only the reviewed static pages, styles, scripts, data, and assets, preserving their directory layout. Keep preview tooling and private working files outside the published output.
-
-Review the About copy and portrait before publication. Experience is hidden in the interface, not private: its text is still visible in the HTML source, so review it separately before publishing. The `noindex` directives are for pre-launch use and are not access control; remove them only when the site is approved for indexing. Deployment of this portfolio does not require changes to the existing AWS Cloud Resume Challenge infrastructure.
-
-## Credits
-
-Technology icons are attributed to Devicon; see the [bundled Devicon license](./assets/icons/DEVICON-LICENSE.txt).
