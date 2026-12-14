@@ -1,0 +1,9 @@
+# Upload only the public static site, not local development files.
+/*
+!/index.html
+!/404.html
+!/assets/
+!/css/
+!/data/
+!/js/
+!/pages/
