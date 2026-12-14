@@ -24,11 +24,3 @@ Thumbs.db
 # Python cache
 __pycache__/
 *.pyc
-
-# Keep private files ignored if copied back into the checkout
-/AGENTS.md
-/.reference/
-profile_info.md
-/dev_server.py
-/del_temp/
-/.PromptforCodex.txt
