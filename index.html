@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Shatrujit Biswal’s DevOps, site reliability engineering (SRE), and platform engineering portfolio, featuring cloud infrastructure, deployment automation, and observability projects.">
+
+    <meta name="robots" content="noindex">
+
+    <title>Shatrujit Biswal | DevOps, SRE &amp; Platform Engineering</title>
+
+
+    <!-- Restore theme before rendering -->
+    <script src="js/theme-init.js"></script>
+
+    <!-- Design foundation -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/theme-switcher.css">
+    <link rel="stylesheet" href="css/header.css">
+
+    <!-- Theme management -->
+    <script src="js/theme.js" type="module"></script>
+    <script src="js/navigation.js" type="module"></script>
+    <script src="js/featured-projects.js" type="module"></script>
+    <script src="js/skills.js" type="module"></script>
+
+</head>
+
+<body>
+
+
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header">
+    <div class="container header-layout">
+        <a class="site-brand" href="#home" aria-label="sb_ home">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="3"/>
+                <path d="m6 9 3 3-3 3m6 0h5"/>
+            </svg>
+            <span>sb<span class="brand-accent">_</span></span>
+        </a>
+
+        <nav class="site-nav" id="site-navigation" aria-label="Primary">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Navigation menu"
+                aria-expanded="false" aria-controls="site-navigation">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path class="menu-open-icon" d="M4 6h16M4 12h16M4 18h16"/>
+                <path class="menu-close-icon" d="m6 6 12 12M18 6 6 18"/>
+            </svg>
+        </button>
+
+        <div class="header-controls">
+
+            <button class="theme-switcher"
+                    id="theme-toggle"
+                    type="button"
+                    role="switch"
+                    aria-label="Dark mode"
+                    aria-checked="false">
+
+                <span class="theme-sky" aria-hidden="true"></span>
+                <span class="theme-indicator" aria-hidden="true"></span>
+            </button>
+        </div>
+
+    </div>
+</header>
+
+    <main id="main-content" tabindex="-1">
+
+        <section class="hero" id="home" aria-labelledby="hero-title" tabindex="-1">
+            <div class="container hero-layout">
+                <div class="hero-content">
+                    <h1 id="hero-title">
+                        <span class="hero-greeting">Hi, I’m</span>
+                        <span class="hero-name">Shatrujit Biswal</span>
+                    </h1>
+                    <p class="hero-role">DevOps / SRE </p>
+                    <p class="hero-tagline">Build. Operate. <span class="text-accent">Scale.</span></p>
+                    <p class="hero-intro text-muted">
+                        I work across DevOps & SRE with a focus on production reliability, cloud
+                        infrastructure, automation, and observability.
+                    </p>
+                    <div class="flex-group">
+                        <a href="#projects" class="btn btn-primary">View Projects <span aria-hidden="true">&rarr;</span></a>
+                        <a href="#about" class="btn btn-secondary">About Me</a>
+                    </div>
+                </div>
+                <div class="hero-portrait">
+                    <span class="hero-portrait-tail" aria-hidden="true"></span>
+                    <img src="assets/images/projects/profile_WBG.png"
+                         alt="Portrait of Shatrujit Biswal" width="200" height="200" fetchpriority="high">
+                </div>
+            </div>
+        </section>
+
+        <div class="section container profile-panels">
+            <section class="card" id="about" aria-labelledby="about-title" tabindex="-1">
+                <h2 class="section-title" id="about-title">About Me</h2>
+                <div class="grid grid-2 about-details">
+                    <div class="text-muted">
+                        <p>I work as a Site Reliability Engineer. I monitor production servers,
+                            check server health and data flow, support and validate deployments,
+                            and help with disaster recovery.</p>
+                        <p>In my DevOps and platform engineering projects, I focus on making infrastructure repeatable
+                            and easier to monitor.</p>
+                    </div>
+                    <div>
+                        <h3>What I build in my projects</h3>
+                        <ul class="about-focus text-muted">
+                            <li>AWS infrastructure defined with Terraform</li>
+                            <li>Repeatable server configuration with Ansible</li>
+                            <li>Multi-container applications with Docker Compose</li>
+                            <li>Automated deployments with GitHub Actions</li>
+                            <li>Monitoring with Prometheus and Grafana</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card" id="experience" aria-labelledby="experience-title" tabindex="-1" hidden>
+                <h2 class="section-title" id="experience-title">Experience</h2>
+                <ol class="experience-timeline" role="list">
+                    <li>
+                        <p class="experience-dates"><time datetime="2026-06">June 2026</time>–Present</p>
+                        <h3>Site Reliability Engineer (SRE)</h3>
+                        <p class="text-muted">I monitor production servers and check data flow. I review deployment instructions,
+                            support deployments and verify the results, take part in disaster recovery, and rotate passwords.</p>
+                    </li>
+                    <li>
+                        <p class="experience-dates"><time datetime="2024-10">October 2024</time>–<time datetime="2026-05">May 2026</time></p>
+                        <h3>DevOps Trainee</h3>
+                        <p class="text-muted">I worked on cloud infrastructure and automation, gaining hands-on experience
+                            with AWS, Terraform, Docker, and CI/CD workflows.</p>
+                    </li>
+                    <li>
+                        <p class="experience-dates"><time datetime="2024-05">May 2024</time>–<time datetime="2024-10">October 2024</time></p>
+                        <h3>System Administrator</h3>
+                        <p class="text-muted">I supported end users by resolving operating system, hardware, and application
+                            issues through ServiceNow.</p>
+                    </li>
+                </ol>
+            </section>
+        </div>
+
+        <section class="section container" id="projects" aria-labelledby="projects-title" tabindex="-1">
+            <h2 class="section-title" id="projects-title">Featured Projects</h2>
+            <p class="text-muted">I build hands-on projects in cloud infrastructure, deployment automation, and observability.</p>
+
+            <!-- Keep the project links available if JavaScript or the data request fails. -->
+            <div id="featured-projects">
+                <ul class="featured-project-links">
+                    <li><a href="https://github.com/Shatrujit-Biswal/cloud-resume-challenge-aws">Cloud Resume Challenge — AWS</a></li>
+                    <li><a href="https://github.com/Shatrujit-Biswal/terraform-aws-infra">AWS Infrastructure Automation with Terraform</a></li>
+                    <li><a href="https://github.com/Shatrujit-Biswal/monitoring-stack">Monitoring Stack on AWS EC2</a></li>
+                </ul>
+            </div>
+
+            <template id="featured-project-template">
+                <article class="card card-interactive featured-project-card">
+                    <h3></h3>
+                    <p class="text-muted"></p>
+                    <ul class="flex-group featured-project-tags" aria-label="Technologies" role="list"></ul>
+                    <a class="btn btn-secondary featured-project-link">View on GitHub <span aria-hidden="true">&rarr;</span></a>
+                </article>
+            </template>
+
+            <a class="btn btn-primary project-list-link" href="pages/projects.html">View all projects</a>
+        </section>
+
+        <section class="section container" id="skills" aria-labelledby="skills-title" tabindex="-1">
+            <h2 class="section-title" id="skills-title">Skills</h2>
+            <p class="text-muted">Tools I’ve used in hands-on projects and DevOps training.</p>
+
+            <!-- Keep the skills readable if JavaScript or the data request fails. -->
+            <ul class="skills-grid" id="skills-grid" role="list">
+                <li class="skill-tile">AWS</li>
+                <li class="skill-tile">Terraform</li>
+                <li class="skill-tile">Ansible</li>
+                <li class="skill-tile">Docker</li>
+                <li class="skill-tile">Linux</li>
+                <li class="skill-tile">Git</li>
+                <li class="skill-tile">GitHub Actions</li>
+                <li class="skill-tile">Python</li>
+                <li class="skill-tile">Bash</li>
+                <li class="skill-tile">Prometheus</li>
+                <li class="skill-tile">Grafana</li>
+                <li class="skill-tile">Nginx</li>
+            </ul>
+
+            <template id="skill-tile-template">
+                <li class="skill-tile">
+                    <img alt="" width="32" height="32" loading="lazy" decoding="async">
+                    <span></span>
+                </li>
+            </template>
+        </section>
+
+        <section class="section container" id="contact" aria-labelledby="contact-title" tabindex="-1">
+            <div class="contact-banner">
+                <div>
+                    <h2 id="contact-title">Let’s connect</h2>
+                    <p>If you find my work interesting or want to talk about DevOps, site reliability, or platform engineering, I’d like to hear from you.</p>
+                </div>
+                <a class="btn btn-primary" href="pages/contact.html">Contact me</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <a class="footer-brand" href="#home" aria-label="sb_ home">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="3"/>
+                    <path d="m6 9 3 3-3 3m6 0h5"/>
+                </svg>
+                <span>sb<span class="brand-accent">_</span></span>
+            </a>
+            <small class="text-muted">&copy; 2026 Shatrujit Biswal</small>
+            <a class="social-link" href="https://github.com/Shatrujit-Biswal">GitHub</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>

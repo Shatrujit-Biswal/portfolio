@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Cloud Resume Challenge — AWS",
+        "description": "I built a static resume site on AWS with a serverless visitor counter, Terraform-managed infrastructure, and separate frontend and backend deployment workflows.",
+        "technologies": ["AWS", "Terraform", "GitHub Actions"],
+        "repository": "https://github.com/Shatrujit-Biswal/cloud-resume-challenge-aws"
+    },
+    {
+        "title": "AWS Infrastructure Automation with Terraform",
+        "description": "I used Terraform to provision EC2 and its security groups, store Terraform state in S3, and automate web server setup with Bash.",
+        "technologies": ["Terraform", "Amazon EC2", "Bash"],
+        "repository": "https://github.com/Shatrujit-Biswal/terraform-aws-infra"
+    },
+    {
+        "title": "Monitoring Stack on AWS EC2",
+        "description": "I set up Prometheus to collect application and host metrics across EC2 instances, then used Grafana to visualize them.",
+        "technologies": ["Amazon EC2", "Prometheus", "Grafana"],
+        "repository": "https://github.com/Shatrujit-Biswal/monitoring-stack"
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "name": "AWS",
+        "icon": "aws.svg"
+    },
+    {
+        "name": "Terraform",
+        "icon": "terraform.svg"
+    },
+    {
+        "name": "Ansible",
+        "icon": "ansible.svg"
+    },
+    {
+        "name": "Docker",
+        "icon": "docker.svg"
+    },
+    {
+        "name": "Linux",
+        "icon": "linux.svg"
+    },
+    {
+        "name": "Git",
+        "icon": "git.svg"
+    },
+    {
+        "name": "GitHub Actions",
+        "icon": "github-actions.svg"
+    },
+    {
+        "name": "Python",
+        "icon": "python.svg"
+    },
+    {
+        "name": "Bash",
+        "icon": "bash.svg"
+    },
+    {
+        "name": "Prometheus",
+        "icon": "prometheus.svg"
+    },
+    {
+        "name": "Grafana",
+        "icon": "grafana.svg"
+    },
+    {
+        "name": "Nginx",
+        "icon": "nginx.svg"
+    }
+]

@@ -1,0 +1,112 @@
+/* Day and night scenes inside a single theme button. */
+.theme-switcher {
+    --sky-color: var(--color-background);
+    --orb-color: var(--color-accent);
+    --orb-travel: calc(var(--switch-width) - 54px);
+    --switch-width: 98px;
+
+    position: relative;
+    isolation: isolate;
+    inline-size: var(--switch-width);
+    block-size: 54px;
+    border-radius: var(--radius-full);
+    padding: 0;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.theme-switcher[aria-checked="true"] {
+    --sky-color: var(--color-surface-alt);
+    --orb-color: var(--color-primary);
+}
+
+.theme-sky,
+.theme-indicator {
+    position: absolute;
+    pointer-events: none;
+}
+
+.theme-sky {
+    inset: 0;
+    border-radius: inherit;
+    background-color: color-mix(in srgb, var(--sky-color) 85%, transparent);
+    transition: background-color 300ms ease;
+}
+
+.theme-sky::before,
+.theme-sky::after,
+.theme-indicator::after {
+    position: absolute;
+    content: "";
+    transition: opacity 250ms ease;
+}
+
+/* Cloud on the day side, stars on the night side. */
+.theme-sky::before {
+    --cloud-color: #72a2aa;
+
+    inset: 0 10px 0 auto;
+    width: 34px;
+    background:
+        radial-gradient(circle at 46% 46%, var(--cloud-color) 0 7px, transparent 7.5px),
+        radial-gradient(circle at 25% 58%, var(--cloud-color) 0 6px, transparent 6.5px),
+        radial-gradient(circle at 68% 58%, var(--cloud-color) 0 7px, transparent 7.5px);
+}
+
+.theme-sky::after {
+    inset: 0 auto 0 11px;
+    width: 34px;
+    background:
+        radial-gradient(circle at 28% 34%, var(--color-accent-text) 0 1.5px, transparent 2px),
+        radial-gradient(circle at 72% 51%, var(--color-accent-text) 0 2px, transparent 2.5px),
+        radial-gradient(circle at 36% 72%, var(--color-accent-text) 0 1px, transparent 1.5px);
+    opacity: 0;
+}
+
+.theme-indicator {
+    inset: 4px auto auto 4px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--orb-color);
+    box-shadow: inset 0 0 0 2px rgb(0 0 0 / 12%), 0 2px 4px rgb(0 0 0 / 20%);
+    transition: transform 300ms ease, background-color 300ms ease;
+}
+
+.theme-indicator::after {
+    inset: 0;
+    border-radius: inherit;
+    background:
+        radial-gradient(circle at 34% 36%, var(--color-text-muted) 0 4px, transparent 4.5px),
+        radial-gradient(circle at 67% 47%, var(--color-text-muted) 0 3px, transparent 3.5px),
+        radial-gradient(circle at 45% 70%, var(--color-text-muted) 0 2.5px, transparent 3px);
+    opacity: 0;
+}
+
+.theme-switcher[aria-checked="true"] .theme-indicator {
+    transform: translateX(var(--orb-travel));
+}
+
+.theme-switcher[aria-checked="true"] .theme-sky::before {
+    opacity: 0;
+}
+
+.theme-switcher[aria-checked="true"] .theme-sky::after,
+.theme-switcher[aria-checked="true"] .theme-indicator::after {
+    opacity: 1;
+}
+
+body {
+    transition: background-color var(--transition-normal), color var(--transition-normal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .theme-sky,
+    .theme-sky::before,
+    .theme-sky::after,
+    .theme-indicator,
+    .theme-indicator::after,
+    body {
+        transition: none;
+    }
+}

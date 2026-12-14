@@ -1,0 +1,91 @@
+
+/* =========================================
+   PORTFOLIO — COLOR THEMES
+   ========================================= */
+
+/* Day theme */
+:root,
+:root[data-theme="light"] {
+
+    color-scheme: light;
+
+    /* Primary palette */
+    --color-background: #F3EEE8;
+    --color-primary: #17645F;
+    --color-accent: #FF6845;
+
+    /* Surfaces */
+    --color-surface: #FAF7F2;
+    --color-surface-alt: #E7E8DF;
+
+    /* Text */
+    --color-text: #17645F;
+    --color-text-muted: #506B67;
+    --color-accent-text: #A83217;
+    --color-on-accent: #111111;
+
+    /* Borders and states */
+    --color-border: #D6DED6;
+    --color-accent-hover: #F05735;
+    --color-focus: #17645F;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 8px rgba(23, 100, 95, 0.06);
+    --shadow-md: 0 8px 24px rgba(23, 100, 95, 0.10);
+    --shadow-lg: 0 16px 48px rgba(23, 100, 95, 0.14);
+}
+
+/* Night theme */
+:root[data-theme="dark"] {
+
+    color-scheme: dark;
+
+    --color-background: #111111;
+    --color-primary: #F3EEE3;
+    --color-accent: #D9541E;
+
+    --color-surface: #1C1C1C;
+    --color-surface-alt: #262626;
+
+    --color-text: #F3EEE3;
+    --color-text-muted: #B5B0A6;
+    --color-accent-text: #F18456;
+    --color-on-accent: #111111;
+
+    --color-border: #383632;
+    --color-accent-hover: #ED6B35;
+    --color-focus: #F3EEE3;
+
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.20);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.30);
+    --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.40);
+}
+
+/* Follow system preference when no manual theme exists */
+@media (prefers-color-scheme: dark) {
+
+    :root:not([data-theme]) {
+
+        color-scheme: dark;
+
+        --color-background: #111111;
+        --color-primary: #F3EEE3;
+        --color-accent: #D9541E;
+
+        --color-surface: #1C1C1C;
+        --color-surface-alt: #262626;
+
+        --color-text: #F3EEE3;
+        --color-text-muted: #B5B0A6;
+        --color-accent-text: #F18456;
+        --color-on-accent: #111111;
+
+        --color-border: #383632;
+        --color-accent-hover: #ED6B35;
+        --color-focus: #F3EEE3;
+
+        --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.20);
+        --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.30);
+        --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.40);
+    }
+}
