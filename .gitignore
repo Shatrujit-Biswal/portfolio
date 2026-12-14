@@ -1,4 +1,4 @@
-# Environment variables
+# Local-only files and environment variables
 .env
 .env.*
 !.env.example
@@ -21,24 +21,14 @@ Thumbs.db
 *.bak
 *.log
 
-# Development dependencies and output
-node_modules/
-dist/
-build/
-
 # Python cache
 __pycache__/
 *.pyc
 
-# Private project context
+# Keep private files ignored if copied back into the checkout
 /AGENTS.md
 /.reference/
 profile_info.md
-
-# Local preview server (not part of the repository or deployment)
 /dev_server.py
-
-# Archived local folders
 /del_temp/
-
-.PromptforCodex.txt
+/.PromptforCodex.txt
