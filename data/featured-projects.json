@@ -16,5 +16,17 @@
         "description": "I set up Prometheus to collect application and host metrics across EC2 instances, then used Grafana to visualize them.",
         "technologies": ["Amazon EC2", "Prometheus", "Grafana"],
         "repository": "https://github.com/Shatrujit-Biswal/monitoring-stack"
+    },
+    {
+        "title": "Ansible Infrastructure Automation",
+        "description": "I wrote Ansible roles to configure Apache web servers, a MariaDB database, and shared settings such as time synchronization.",
+        "technologies": ["Ansible", "Apache HTTP Server", "MariaDB"],
+        "repository": "https://github.com/Shatrujit-Biswal/ansible-infra-automation"
+    },
+    {
+        "title": "Docker Multi-Container Application",
+        "description": "I used Docker Compose to run an Nginx reverse proxy in front of a Flask API that tracks visits in Redis.",
+        "technologies": ["Docker Compose", "Nginx", "Flask", "Redis"],
+        "repository": "https://github.com/Shatrujit-Biswal/docker-multi-container-app"
     }
 ]

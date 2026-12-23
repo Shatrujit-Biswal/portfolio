@@ -7,7 +7,7 @@ A static portfolio showcasing my work across DevOps, site reliability engineerin
 | Page | Path | What it contains |
 | --- | --- | --- |
 | [Home](./index.html) | `/` | Introduction, About, featured projects, skills, a contact call to action, and a footer. The Experience timeline is in the markup but hidden by default, including its navigation link. |
-| [Projects](./pages/projects.html) | `/pages/projects.html` | A dedicated project listing. It currently shows the same three projects as the homepage; each card links to GitHub rather than to an individual project page. |
+| [Projects](./pages/projects.html) | `/pages/projects.html` | The full project listing, including the three projects featured on the homepage. Each card links to its GitHub repository. |
 | [Contact](./pages/contact.html) | `/pages/contact.html` | Links to LinkedIn, GitHub, and X. There is no contact form. |
 
 ## Featured work

@@ -34,7 +34,8 @@ async function loadFeaturedProjects() {
     }
 
     const cards = document.createDocumentFragment();
-    for (const project of projects) {
+    const limit = container.dataset.projectLimit ?? projects.length;
+    for (const project of projects.slice(0, limit)) {
         if (!project || typeof project.title !== "string" ||
             typeof project.description !== "string" || typeof project.repository !== "string" ||
             !githubRepository.test(project.repository) || !Array.isArray(project.technologies) ||
